@@ -16,7 +16,7 @@
     "node": ">=26"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "^1.1.1",
+    "@napi-rs/canvas": "^1.2.1",
     "@types/node": "^26.6.11",
     "@types/plotly.js": "^3.0.15",
     "electron": "^45.5.0",
