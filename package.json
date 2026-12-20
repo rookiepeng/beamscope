@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@napi-rs/canvas": "^1.2.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/plotly.js": "^3.0.15",
     "electron": "^45.7.0",
     "electron-builder": "^26.18.0",
